@@ -4,7 +4,7 @@
 
 ## 一般步骤
 
-[自定义大逃杀](https://github.com/XColorful/BattleRoyale)的配置文件设计为支持任意数量的预设（见[配置设计](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Edit-CBR-configuration#配置设计)的说明）、而大多数单个预设文件内可准备多个配置，因此选中**配置文件（预设文件）**后可能需要再选中特定的配置：
+[自定义大逃杀](https://github.com/XColorful/BattleRoyale)的配置文件设计为支持任意数量的预设（见[配置设计](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Edit-CBR-configuration#配置设计)的说明）、而大多数单个预设文件内可准备多个配置，因此选中**配置文件（预设文件）** 后可能需要再选中特定的配置：
 - 先用指令切换**配置文件**
 - 再用指令选中文件内的**单个配置**，由于允许名称重复，你需要查看配置的唯一ID（个别配置类型直接以文件为单个配置的则不需要）
 - _"default": true_ 仅用于[重载配置](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)时选中并应用配置，手动更换配置文件时无效果
@@ -15,7 +15,7 @@
 - 使用指令[大逃杀游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#大逃杀游戏配置)切换游戏规则、出生、区域**预设文件**
 - 切换预设文件后，再使用[切换大逃杀选中配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#切换大逃杀选中配置)选中文件内配置（如无该配置的指令则属于个别不需要此操作的类型）
 - 可以使用指令[查询选定游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Game-command#查询选定游戏配置)
-> 手动更换配置文件时不会立即[切换大逃杀选中配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#切换大逃杀选中配置)
+> [切换配置文件](https://github.com/XColorful/BattleRoyale/wiki/Config-command)不会立即[切换大逃杀选中配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#切换大逃杀选中配置)
 - 切换[服务端配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#服务端配置)后也需要[应用选中的服务端配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#应用选中的服务端配置)
 
 ## 非大逃杀配置
@@ -40,7 +40,7 @@ The configuration files for [Custom BattleRoyale](https://github.com/XColorful/B
 - Use the command [BattleRoyale config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#BattleRoyale-config) to switch game rules, spawn, and zone **preset files**.
 - After switching the preset file, use [Switch BattleRoyale selected config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Switch-BattleRoyale-selected-config) to select a configuration within the file (if there's no specific command for that configuration, it belongs to a type that doesn't require this step).
 - You can use the command [Query selected game config](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Query-selected-game-config).
-> Manually changing configuration files will not immediately [Switch BattleRoyale selected config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Switch-BattleRoyale-selected-config)
+> [Switch config file](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Switch-config-file) will not immediately [Switch BattleRoyale selected config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Switch-BattleRoyale-selected-config)
 - After switching [Server Config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Server-config), you also need to [Apply selected Server config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Apply-selected-Server-config).
     
 
