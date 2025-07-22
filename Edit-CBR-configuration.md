@@ -2,6 +2,8 @@
 
 > 详细大逃杀配置Wiki：[配置文件说明](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction)
 
+## 配置设计
+
 [自定义大逃杀](https://github.com/XColorful/BattleRoyale)并没有游戏内修改配置的设计，而是任意单个配置均支持提前准备任意数量的预设，并且所有配置项均可热加载，从而实现游戏内快捷切换，因此：
 - 你应该在游戏外编写配置文件
 - 如果默认配置不够满足需要，你需要提前准备好足够数量的预设
@@ -28,6 +30,8 @@
 # English
 
 > Detailed BattleRoyale Configuration Wiki: [Configuration Introduction](https://github.com/XColorful/BattleRoyale/wiki/Configuration-introduction#English)
+
+## Configuration design
 
 [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale) does not feature in-game configuration modification. Instead, any single configuration supports preparing an arbitrary number of presets in advance, and all configuration items can be hot-reloaded, enabling quick switching in-game. Therefore:
 - You should write configuration files outside the game.
