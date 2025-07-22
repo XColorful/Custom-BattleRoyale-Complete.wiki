@@ -26,6 +26,7 @@
 - [原版规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#原版规则配置)仅在此阶段应用一次且发生在自动分配队伍之后
 - 立即对游戏玩家应用[原版规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#原版规则配置)设定的游戏模式，并传送至大厅
 - 在此阶段预计算出生信息（位置、随机偏移等），不在日志中显示
+> 可以在这个阶段与玩家商量原版规则，临时修改而无需[重载配置](https://github.com/XColorful/BattleRoyale/wiki/Reload-command)，不在开始游戏时应用原版规则是刻意为之
 
 提醒玩家使用[队伍管理](https://github.com/XColorful/BattleRoyale/wiki/Team-command)指令而不是原版队伍指令
 > [自定义大逃杀](https://github.com/XColorful/BattleRoyale)的队伍管理独立于原版队伍系统
@@ -94,6 +95,7 @@ Execute the [Initialize the game](https://github.com/XColorful/BattleRoyale/wiki
 - [Vanilla gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#Vanilla-gamerule) is applied only once at this stage and occurs after automatic team assignment.
 - Immediately applies the game mode set in [Vanilla gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#Vanilla-gamerule) to game players and teleports them to the lobby.
 - Pre-calculates spawn information (location, random offset, etc.) at this stage; not displayed in logs.
+> You can discuss vanilla rules with players at this stage and make temporary modifications without [reload configurations](https://github.com/XColorful/BattleRoyale/wiki/Reload-command#English); it's intentional that the vanilla rules aren't applied when starting the game.
 
 Remind players to use [Team command](https://github.com/XColorful/BattleRoyale/wiki/Team-command#English) commands instead of vanilla team commands.
 > [Custom BattleRoyale's](https://github.com/XColorful/BattleRoyale) team management is independent of the vanilla team system.
