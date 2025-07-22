@@ -6,7 +6,7 @@
 	- 整合包说明
 		- [枪械](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction)
 		- [小地图](https://github.com/XColorful/MapMod-introduction)
-		- [区域偏移](https://github.com/XColorful/Zone-introduction)
+		- [区域](https://github.com/XColorful/Zone-introduction)
 		- [物资刷新](https://github.com/XColorful/Loot-introduction)
 
 - [Home](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki#English)
@@ -17,5 +17,5 @@
 	- Modpack Introduction
 		- [Gun Mod](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction#English)
 		- [Minimap](https://github.com/XColorful/MapMod-introduction#English)
-		- [Zone Offset](https://github.com/XColorful/Zone-introduction#English)
+		- [Zone](https://github.com/XColorful/Zone-introduction#English)
 		- [Loot generation](https://github.com/XColorful/Loot-introduction#English)
