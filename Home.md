@@ -13,9 +13,9 @@
 包含服主以及服务器玩家会遇到的一些常见问题
 
 - [枪械](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction)
-- [小地图](https://github.com/XColorful/MapMod-introduction)
-- [区域](https://github.com/XColorful/Zone-introduction)
-- [物资刷新](https://github.com/XColorful/Loot-introduction)
+- [小地图](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction)
+- [区域](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction)
+- [物资刷新](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction)
 
 # English
 
@@ -32,6 +32,6 @@ For server owners using the modpack to host a server, you need to know the follo
 Includes common issues that server owners and players may encounter:
 
 - [Gun Mod](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction#English)
-- [Minimap](https://github.com/XColorful/MapMod-introduction#English)
-- [Zone](https://github.com/XColorful/Zone-introduction#English)
-- [Loot generation](https://github.com/XColorful/Loot-introduction#English)
+- [Minimap](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction#English)
+- [Zone](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction#English)
+- [Loot generation](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction#English)
