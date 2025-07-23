@@ -66,7 +66,10 @@
 
 ##### 区域包含随机性/没有启用统计数据/服务器活动结束了
 按以下顺序排查：
+- 如果在[大逃杀规则配置](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#大逃杀规则配置)中启用了记录大逃杀游戏统计数据，检查[大逃杀统计数据](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats)，获得区域信息
+- 如果服务器还未关闭，执行[查询选定游戏配置](https://github.com/XColorful/BattleRoyale/wiki/Game-command#查询选定游戏配置)得知优先检查哪一个配置文件
 - 如果区域生成失败，日志文件里会有警告，通常是因为某个[单个配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#单个配置)错误，或者该区域的生成依赖一个先前未生成/生成失败的区域
+- 检查[区域配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config)
 > [自定义大逃杀](https://github.com/XColorful/BattleRoyale)的各个区域相互独立，请仔细计算[单个配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#单个配置)里区域生成延迟（单位为tick）是否符合预期的出场顺序
 
 ### 性能问题
@@ -154,7 +157,10 @@ Ensure that recording Battle Royale game statistics is enabled in [BattleRoyale 
 
 ##### Zone Contains Randomness/Statistics Not Enabled/Server Activity Ended
 Troubleshoot in the following order:
+- If recording Battle Royale game statistics is enabled in [BattleRoyale gamerule](https://github.com/XColorful/BattleRoyale/wiki/Gamerule-config#BattleRoyale-gamerule), check [BattleRoyale stats](https://github.com/XColorful/BattleRoyale/wiki/BattleRoyale-stats#English) to obtain zone information.
+- If the server has not yet shut down, execute [Query selected game config](https://github.com/XColorful/BattleRoyale/wiki/Game-command#Query-selected-game-config) to determine which configuration file to prioritize checking.
 - If zone generation failed, there will be warnings in the log file, usually because an [Single zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Single-zone-config) is incorrect, or the zone's generation depends on a previously ungenerated or failed zone.
+- Check [Zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#English).
 > Each zone in [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale#English) is independent. Please carefully calculate the [Single zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Single-zone-config) zone generation delay (in ticks) to match the expected appearance order.
 
 ### Performance Issues
