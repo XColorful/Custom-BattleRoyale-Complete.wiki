@@ -5,9 +5,9 @@
 		- [开始大逃杀游戏](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Start-BattleRoyale)
 	- 整合包说明
 		- [枪械](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction)
-		- [小地图](https://github.com/XColorful/MapMod-introduction)
-		- [区域](https://github.com/XColorful/Zone-introduction)
-		- [物资刷新](https://github.com/XColorful/Loot-introduction)
+		- [小地图](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction)
+		- [区域](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction)
+		- [物资刷新](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction)
 
 - [Home](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki#English)
 	- Modpack Usage Tutorial
@@ -16,6 +16,6 @@
 		- [Start BattleRoyale game](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Start-BattleRoyale#English)
 	- Modpack Introduction
 		- [Gun Mod](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction#English)
-		- [Minimap](https://github.com/XColorful/MapMod-introduction#English)
-		- [Zone](https://github.com/XColorful/Zone-introduction#English)
-		- [Loot generation](https://github.com/XColorful/Loot-introduction#English)
+		- [Minimap](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction#English)
+		- [Zone](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction#English)
+		- [Loot generation](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction#English)
