@@ -50,11 +50,11 @@
 
 ### 物资刷新
 
-见[常见物资刷新问题](https://github.com/XColorful/Loot-introduction#常见物资刷新问题)
+见[常见物资刷新问题](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction#常见物资刷新问题)
 
 ### 区域
 
-该类别的问题较为复杂，详细见[区域](https://github.com/XColorful/Zone-introduction#常见区域问题)介绍
+该类别的问题较为复杂，详细见[区域](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction#常见区域问题)介绍
 
 ### 离开游戏
 
@@ -64,7 +64,7 @@
 ### 客户端问题
 
 - 枪械物品显示不正确：见[客户端显示错误](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction#客户端显示错误)
-- 不显示小地图：见[客户端显示问题](https://github.com/XColorful/MapMod-introduction#客户端显示问题)
+- 不显示小地图：见[客户端显示问题](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction#客户端显示问题)
 
 # English
 
@@ -120,11 +120,11 @@ Execute [Start game](https://github.com/XColorful/BattleRoyale/wiki/Game-command
 
 ### Loot Generation
 
-See [Common loot generation issues](https://github.com/XColorful/Loot-introduction#Common-loot-generation-issues).
+See [Common loot generation issues](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Loot-introduction#Common-loot-generation-issues).
 
 ### Zones
 
-Issues in this category are more complex; for details, see [Zones](https://github.com/XColorful/Zone-introduction#Common-zone-issue) introduction.
+Issues in this category are more complex; for details, see [Zones](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/Zone-introduction#Common-zone-issue) introduction.
 
 ### Leaving the Game
 
@@ -134,4 +134,4 @@ Issues in this category are more complex; for details, see [Zones](https://githu
 ### Client Issues
 
 - Incorrect display of gun items: See [Client display errors](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/GunMod-introduction#Client-display-errors).
-- Minimap not displayed: See [Client display issues](https://github.com/XColorful/MapMod-introduction#Client-display-issues).
+- Minimap not displayed: See [Client display issues](https://github.com/XColorful/Custom-BattleRoyale-Complete/wiki/MapMod-introduction#Client-display-issues).
