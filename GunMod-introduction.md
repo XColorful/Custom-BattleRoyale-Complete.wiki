@@ -95,7 +95,7 @@ TaCZ1.1.4枪械资源文件复制到 _./minecraft/tacz_ 下
 	"item": "tacz:modern_kinetic_gun",
 	"count": 1,
 	"nbt": "{GunId:\"tacz:m700\",GunFireMode:\"SEMI\"}"
-},
+}
 ```
 
 # English
@@ -196,5 +196,5 @@ For items not generating or abnormal firing modes:
 	"item": "tacz:modern_kinetic_gun",
 	"count": 1,
 	"nbt": "{GunId:\"tacz:m700\",GunFireMode:\"SEMI\"}"
-},
+}
 ```
