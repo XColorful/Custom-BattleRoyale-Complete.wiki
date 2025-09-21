@@ -15,7 +15,7 @@
 ## 简述区域配置
 
 ### 区域颜色
-在[单个配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#单个配置)中调整，[自定义大逃杀](https://github.com/XColorful/BattleRoyale)通用颜色格式为 \#RRGGBB 或 \#RRGGBBAA
+在[单个配置](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#单个配置)中调整，[自定义大逃杀](https://github.com/XColorful/BattleRoyale)通用颜色格式为 _\#RRGGBB_ 或 _\#RRGGBBAA_
 - 建议提前跟玩家声明各个颜色/透明度代表的意思（比如用不透明蓝色区域表示边界，用低透明绿色区域表示下一圈的提示）
 - 避免用过多的区域组成鲜艳的颜色，玩家可以调整[区域渲染配置](https://github.com/XColorful/BattleRoyale/wiki/Render-config#区域渲染配置)并[应用选中的客户端配置](https://github.com/XColorful/BattleRoyale/wiki/Config-command#应用选中的客户端配置)
 
@@ -85,7 +85,7 @@
 #### 不知道哪个区域造成卡顿
 
 如果实在需要同时存在非常多的区域，这里提供一点优化方案：
-- 精确错开区域tick时间：，均摊计算开销
+- 精确错开区域tick时间：均摊计算开销
 - 减少带宽消耗：降低模拟距离或减少粒子频率/增加粒子冷却
 - 对于长时间存在的边界区域（玩家始终在区域内），降低tick频率，增加区域伤害
 
@@ -106,7 +106,7 @@ In [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale#English), a s
 ## Brief Overview of Zone Configuration
 
 ### Zone Color
-Adjustable in [Single zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Single-zone-config). The common color format for [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale#English) is \#RRGGBB or \#RRGGBBAA.
+Adjustable in [Single zone config](https://github.com/XColorful/BattleRoyale/wiki/Zone-config#Single-zone-config). The common color format for [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale#English) is _\#RRGGBB_ or _\#RRGGBBAA_.
 - It's recommended to inform players beforehand what each color/opacity represents (e.g., use opaque blue for boundaries, or low-opacity green for the next zone's hint).
 - Avoid using too many zones to create overly vibrant colors. Players can adjust [Zone render config](https://github.com/XColorful/BattleRoyale/wiki/Render-config#Zone-render-config) and [Apply selected Client config](https://github.com/XColorful/BattleRoyale/wiki/Config-command#Apply-selected-Client-config).
 
