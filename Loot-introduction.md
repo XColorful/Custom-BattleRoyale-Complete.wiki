@@ -22,7 +22,7 @@
 - 在[游戏刷新设置](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#游戏刷新设置)调整配置
 > 管理器会缓存处理过的区块位置、并缓存每次BFS时玩家中心周围一定范围的区块位置，当下一次BFS时玩家处于这些区块，不会触发BFS
 - 每次刷新时不更新游戏ID，单个物资刷新器每局只进行一次刷新
-> 有可能通过调整参数使原版箱子多次刷新（[自定义大逃杀](https://github.com/XColorful/BattleRoyale)设计上，刷新时没有对原版箱子标记，同时也最大程度避免兼容问题）
+> [自定义大逃杀](https://github.com/XColorful/BattleRoyale)版本≤0.2.4，有可能通过调整参数使原版箱子多次刷新（刷新时没有对原版箱子标记）
 
 ## 常见物资刷新问题
 
@@ -58,7 +58,7 @@ Automatically generate loot during active gameplay; manual generations are disab
 - Detailed generation parameters can be adjusted in [In-game loot Settings](https://github.com/XColorful/BattleRoyale/wiki/Performance-config#In-game-loot-Settings).
 > The manager caches processed chunk locations and also caches player center chunk locations from each BFS cycle. This means a new BFS will not be triggered if players are within these cached center chunks during a subsequent BFS.
 - The game ID is not updated during each refresh. Individual loot spawner only generate once per game round.
-> It might be possible to allow vanilla chests to generate multiple times by adjusting parameters. However, by design, [Custom Battle Royale](https://github.com/XColorful/BattleRoyale) does not tag vanilla chests during generation and also minimize compatibility issues.
+> For [Custom BattleRoyale](https://github.com/XColorful/BattleRoyale) versions ≤ 0.2.4, it might be possible to allow vanilla chests to generate multiple times by adjusting parameters (does not tag vanilla chests during generation).
 
 ## Common loot generation issues
 
